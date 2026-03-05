@@ -1,0 +1,18 @@
+{
+  "name": "ksk",
+  "version": "1.0.0",
+  "description": "A minecraft server plugin by Krien",
+  "main": "Main.js",
+  "scripts": {
+    "tsc": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Krien",
+  "license": "MIT",
+  "dependencies": {
+    "@levimc-lse/scaffold": "^1.0.0",
+    "@levimc-lse/types": "^2.18.7",
+    "@types/node": "^25.3.3",
+    "typescript": "^5.9.3"
+  }
+}
